@@ -1,6 +1,6 @@
-# Music Player
+# Bit-Perfect Music Player
 
-Music Player is a basic local music player app that showcases native bit-perfect support on Android 14+.
+Bit-Perfect Music Player is a basic local music player app that showcases native bit-perfect support on Android 14+.
 
 This app was meant for personal use, but I decided to share it with anyone looking for a simple music app with native bit-perfect support.
 
