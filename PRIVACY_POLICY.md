@@ -1,8 +1,8 @@
-# Privacy Policy — Music Player
+# Privacy Policy — Bit-Perfect Music Player
 
 *Effective date: November 28, 2026*
 
-Music Player ("the app") is a local music player for Android phones and Android TV. This policy explains what information the app uses, where it goes, and why.
+Bit-Perfect Music Player ("the app") is a local music player for Android phones and Android TV. This policy explains what information the app uses, where it goes, and why.
 
 ## The short version
 
@@ -51,11 +51,11 @@ For any question about this policy: **musicplayer-app@outlook.com**
 
 ---
 
-# Política de privacidad — Music Player
+# Política de privacidad — Bit-Perfect Music Player
 
 *Fecha de vigencia: 28 de noviembre de 2026*
 
-Music Player ("la app") es un reproductor de música local para teléfonos Android y Android TV. Esta política explica qué información usa la app, adónde va y para qué.
+Bit-Perfect Music Player ("la app") es un reproductor de música local para teléfonos Android y Android TV. Esta política explica qué información usa la app, adónde va y para qué.
 
 ## En resumen
 

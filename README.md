@@ -48,7 +48,7 @@ Support for Emby, Jellyfin, Plex or any other server is not currently in my plan
 
 ## Installing
 
-1. Download `MusicPlayer-1.4.0.apk` from [Releases](https://github.com/branches78/Music-Player/releases/latest).
+1. Download `MusicPlayer-1.4.0.apk` from [Releases](https://github.com/branches78/Bit-Perfect-Music-Player/releases/latest).
 2. Open it on the phone and allow installing apps from that source if Android asks.
 3. On first launch, the setup assistant helps you choose your music folder, on the device or on the network.
 
@@ -62,4 +62,4 @@ The app has no accounts, ads or analytics. It only connects to the internet for 
 
 Built with AndroidX Media3, smbj and WavPack. Radio stations from Radio Browser, song info from MusicBrainz and the Cover Art Archive, artist photos from Wikimedia Commons and Deezer, and lyrics from LRCLIB. The full list of open-source libraries and their licenses is in the app, under *Settings › Licenses*.
 
-The source code of this app is not public. This repository is where the app is published: download it from [Releases](https://github.com/branches78/Music-Player/releases/latest).
+The source code of this app is not public. This repository is where the app is published: download it from [Releases](https://github.com/branches78/Bit-Perfect-Music-Player/releases/latest).
